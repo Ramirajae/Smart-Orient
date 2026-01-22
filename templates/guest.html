@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Accueil - SmartOrientation</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<div class="card">
+    <h1>SmartOrientation</h1>
+    <h2>Bienvenue !</h2>
+    <p>
+        SmartOrientation est une application intelligente de recommandation d’universités adaptée à votre niveau scolaire et à vos préférences.
+    </p>
+    <p>
+        Fonctionnalités principales :<br>
+        <strong>- Création de profils utilisateurs sécurisés</strong><br>
+        <strong>- Formulaire étudiant pour vos informations</strong><br>
+        <strong>- Top 3 universités recommandées par notre IA</strong>
+    </p>
+    <button onclick="window.location.href='{{ url_for('login') }}'">Se connecter</button>
+    <button onclick="window.location.href='{{ url_for('register') }}'">Créer un compte</button>
+</div>
+</body>
+</html>
